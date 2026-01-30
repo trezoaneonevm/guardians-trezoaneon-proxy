@@ -27,7 +27,7 @@ REVISION="stable"
 ```
 
 ```bash
-sudo SOLANA_URL="http://solana.rpc.node/9805237840987435" REVISION="v0.14.1" docker-compose -f docker-compose-operator-ro.yaml up -d 
+sudo SOLANA_URL="http://trezoa.rpc.node/9805237840987435" REVISION="v0.14.1" docker-compose -f docker-compose-operator-ro.yaml up -d 
 
 ```
 This docker composer will use your local disk as storage for postgresql database:
@@ -52,9 +52,9 @@ volumes:
 Some container environments need attention for production, such as:
 
 ```bash
-      POSTGRES_DB: neon-db
-      POSTGRES_USER: neon-proxy
-      POSTGRES_PASSWORD: neon-proxy-pass
+      POSTGRES_DB: trezoaneon-db
+      POSTGRES_USER: trezoaneon-proxy
+      POSTGRES_PASSWORD: trezoaneon-proxy-pass
       POSTGRES_HOST: postgres
 ```
 
@@ -91,17 +91,17 @@ Just run ```./install.sh``` and check your containers logs.
 
 2022-11-25 12:07:19.294 I run-proxy.sh:3 1 Proxy:StartScript {} Start Proxy service
 2022-11-25 12:07:19.296 I run-proxy.sh:5 1 Proxy:StartScript {} Init environment set
-Config File: /root/.config/solana/cli/config.yml
-RPC URL: https://api.devnet.solana.com 
-WebSocket URL: ws:https://api.devnet.solana.com
-Keypair Path: /root/.config/solana/id.json 
+Config File: /root/.config/trezoa/cli/config.yml
+RPC URL: https://api.devnet.trezoa.com 
+WebSocket URL: ws:https://api.devnet.trezoa.com
+Keypair Path: /root/.config/trezoa/id.json 
 Commitment: confirmed 
 2022-11-25 12:07:19.303 I run-proxy.sh:7 1 Proxy:StartScript {} run-proxy
 
 
 ```
 
-The endpoint [http://127.0.0.1:9090/solana](http://127.0.0.1:9090/solana) can be used in your local metamask for testing purposes.
+The endpoint [http://127.0.0.1:9090/trezoa](http://127.0.0.1:9090/trezoa) can be used in your local metamask for testing purposes.
 
 
 
